@@ -1,0 +1,97 @@
+@font-face {
+  font-family: 'Montserrat Home';
+  src: url('/portfolio/assets/montserrat-variable.woff2') format('woff2'),
+       url('/portfolio/assets/montserrat-variable.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Gotham Home';
+  src: local('Gotham Pro'), local('GothamPro');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+:root { color: #1b1b1b; background: #fff; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; overflow-x: clip; font: 400 20px/1.35 'Gotham Home', 'Montserrat Home', Arial, sans-serif; letter-spacing: -.025em; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+h1, p, figure { margin: 0; }
+.skip-link { position: absolute; top: -100px; left: 20px; z-index: 3; padding: 10px 14px; background: #1b1b1b; color: #fff; }
+.skip-link:focus { top: 10px; }
+.home-shell { display: flex; flex-direction: column; min-height: 100svh; }
+.home-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 90px; padding: 12px clamp(20px, 2.8vw, 42px); }
+.home-name { display: inline-flex; align-items: center; flex: none; }
+.home-name img { display: block; width: 66px; height: 66px; object-fit: contain; }
+.home-nav { display: flex; align-items: center; gap: clamp(20px, 3vw, 44px); }
+.home-nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.home-main { flex: 1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(310px, .85fr); align-items: start; gap: clamp(44px, 6vw, 100px); width: 100%; max-width: 1600px; margin: 0 auto; padding: clamp(42px, 6vw, 88px) clamp(20px, 2.8vw, 42px) 100px; }
+.home-intro { max-width: 820px; }
+.home-intro h1 { max-width: 800px; margin-bottom: clamp(36px, 4vw, 56px); font-size: clamp(40px, 4vw, 62px); font-weight: 400; line-height: 1.12; letter-spacing: -.055em; }
+.home-copy { max-width: 670px; display: grid; gap: 24px; font-size: clamp(20px, 1.55vw, 24px); line-height: 1.4; }
+.home-copy a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.home-copy a:hover, .home-copy a:focus-visible { color: #dc5048; }
+.home-award-mark { display: inline-block; margin-top: 30px; }
+.home-award-mark img { display: block; width: 126px; height: auto; }
+.home-media { position: relative; overflow: hidden; width: 100%; aspect-ratio: 4 / 5; max-height: 680px; border-radius: 12px; background: #d7d7d4; }
+.home-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .25s ease; }
+.home-image--portrait { object-position: center 38%; }
+.home-image--projects, .home-image--concepts { object-position: center center; }
+.home-adcr-preview { position: absolute; inset: 0; background: #202020 url('./assets/adcr-accent-egor-optimized.jpg') 21% center / auto 100% no-repeat; opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+.home-mercury-collage { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+.home-mercury-pair { position: absolute; top: 50%; left: 0; width: 100%; aspect-ratio: 1; transform: translateY(-50%); }
+.home-mercury-pair img { position: absolute; width: 56%; aspect-ratio: 1; object-fit: cover; object-position: center 70%; }
+.home-mercury-pair img:first-child { top: 8%; right: 2%; }
+.home-mercury-pair img:last-child { bottom: 8%; left: 2%; }
+.home-media[data-active='portrait'] .home-image--portrait,
+.home-media[data-active='projects'] .home-image--projects,
+.home-media[data-active='concepts'] .home-image--concepts { opacity: 1; }
+.home-media[data-active='adcr'] .home-adcr-preview { opacity: 1; }
+.home-media[data-active='mercury'] .home-mercury-collage { opacity: 1; }
+.home-brands { width: 100%; max-width: 1600px; margin: 0 auto; padding: 0 clamp(20px, 2.8vw, 42px) 80px; }
+.home-brands h2 { margin: 0 0 36px; font-size: 20px; font-weight: 400; }
+.brand-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: center; gap: 42px 38px; }
+.brand-list > img, .brand-with-label { display: block; width: 100%; max-width: 170px; max-height: 38px; object-fit: contain; object-position: left center; filter: grayscale(1); opacity: .8; }
+.brand-list > img[src*="wink"] { max-width: 130px; max-height: 45px; }
+.brand-list > img[src*="kion"] { max-width: 145px; }
+.brand-list > img[src*="zarplata"] { height: 38px; object-fit: cover; object-position: center; }
+.brand-list > img[src*="sber"] { filter: grayscale(1) brightness(.65); }
+.brand-list > img[src*="maximum"] { filter: grayscale(1) brightness(.65); }
+.brand-with-label { display: flex; align-items: center; gap: 8px; white-space: nowrap; font-size: 17px; font-weight: 600; }
+.brand-with-label img { width: 32px; height: 32px; object-fit: contain; }
+.brand-list > img:hover, .brand-with-label:hover { filter: none; opacity: 1; }
+.home-footer { display: flex; justify-content: space-between; gap: 20px; padding: 24px clamp(20px, 2.8vw, 42px); font-size: 15px; }
+.home-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 850px) {
+  .home-main { grid-template-columns: 1fr; gap: 48px; align-items: start; }
+  .home-intro { max-width: 760px; }
+  .home-media { max-width: 600px; aspect-ratio: 1 / 1; }
+  .brand-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  .home-header { min-height: 80px; padding: 12px 20px; }
+  .home-nav { gap: 20px; }
+  .home-nav .current { display: none; }
+  .home-name img { width: 56px; height: 56px; }
+  .home-main { padding: 54px 20px 70px; gap: 40px; }
+  .home-intro h1 { margin-bottom: 36px; font-size: clamp(36px, 9.5vw, 52px); }
+  .home-copy { font-size: 20px; gap: 22px; }
+  .home-award-mark { margin-top: 28px; }
+  .home-award-mark img { width: 116px; }
+  .home-media { aspect-ratio: 4 / 5; }
+  .home-brands { padding-bottom: 60px; }
+  .home-brands h2 { margin-bottom: 28px; font-size: 18px; }
+  .brand-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 28px; }
+  .brand-list > img, .brand-with-label { max-height: 38px; }
+  .home-footer { padding: 24px 20px; font-size: 13px; }
+}
+@media (max-width: 360px) {
+  .home-header { padding-left: 18px; padding-right: 18px; }
+  .home-nav { gap: 12px; }
+  .home-main { padding-left: 18px; padding-right: 18px; }
+  .home-intro h1 { font-size: 35px; }
+}
+@media (prefers-reduced-motion: reduce) { .home-image, .home-mercury-collage, .home-adcr-preview { transition: none; } }
