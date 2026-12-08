@@ -1,0 +1,125 @@
+{
+    "artworks": [
+        {
+            "id": "custom-art-37",
+            "number": "37",
+            "title": "Бесконечность",
+            "series": "Музыкальные плакаты",
+            "description": "Вдохновлено треком.",
+            "image": "/lizavetishna/content/uploads/37.jpg",
+            "aspect": 0.8,
+            "palette": [
+                "#f2f0ed",
+                "#474448",
+                "#a8a3a2"
+            ],
+            "seed": 1380
+        },
+        {
+            "id": "custom-art-38",
+            "number": "38",
+            "title": "Признание",
+            "series": "Музыкальные плакаты",
+            "description": "Вдохновлено треком.",
+            "image": "/lizavetishna/content/uploads/38.jpg",
+            "aspect": 0.8,
+            "palette": [
+                "#f2f0ed",
+                "#474448",
+                "#a8a3a2"
+            ],
+            "seed": 1417
+        },
+        {
+            "id": "custom-art-39",
+            "number": "39",
+            "title": "Цветение I",
+            "series": "Музыкальные плакаты",
+            "description": "Вдохновлено треком.",
+            "image": "/lizavetishna/content/uploads/39.jpg",
+            "aspect": 0.8,
+            "palette": [
+                "#f2f0ed",
+                "#474448",
+                "#a8a3a2"
+            ],
+            "seed": 1454
+        },
+        {
+            "id": "custom-art-40",
+            "number": "40",
+            "title": "Цветение II",
+            "series": "Музыкальные плакаты",
+            "description": "Вдохновлено треком.",
+            "image": "/lizavetishna/content/uploads/40.jpg",
+            "aspect": 0.8,
+            "palette": [
+                "#f2f0ed",
+                "#474448",
+                "#a8a3a2"
+            ],
+            "seed": 1491
+        },
+        {
+            "id": "custom-art-41",
+            "number": "41",
+            "title": "О чём мечтать? I",
+            "series": "Музыкальные плакаты",
+            "description": "Вдохновлено треком.",
+            "image": "/lizavetishna/content/uploads/41.jpg",
+            "aspect": 0.70703,
+            "palette": [
+                "#f2f0ed",
+                "#474448",
+                "#a8a3a2"
+            ],
+            "seed": 1528
+        },
+        {
+            "id": "custom-art-42",
+            "number": "42",
+            "title": "О чём мечтать? II",
+            "series": "Музыкальные плакаты",
+            "description": "Вдохновлено треком.",
+            "image": "/lizavetishna/content/uploads/42.jpg",
+            "aspect": 0.70703,
+            "palette": [
+                "#f2f0ed",
+                "#474448",
+                "#a8a3a2"
+            ],
+            "seed": 1565
+        },
+        {
+            "id": "custom-art-43",
+            "number": "43",
+            "title": "О чем мечтать III",
+            "series": "Музыкальные плакаты",
+            "description": "Вдохновлено треком.",
+            "image": "/lizavetishna/content/uploads/43.jpg",
+            "aspect": 0.70703,
+            "palette": [
+                "#f2f0ed",
+                "#474448",
+                "#a8a3a2"
+            ],
+            "seed": 1602
+        },
+        {
+            "id": "custom-art-44",
+            "number": "44",
+            "title": "LYN 26/27",
+            "series": "Музыкальные плакаты",
+            "description": "Вдохновлено треком.",
+            "image": "/lizavetishna/content/uploads/44.jpg",
+            "aspect": 0.70703,
+            "palette": [
+                "#f2f0ed",
+                "#474448",
+                "#a8a3a2"
+            ],
+            "seed": 1639
+        }
+    ],
+    "projects": []
+}
